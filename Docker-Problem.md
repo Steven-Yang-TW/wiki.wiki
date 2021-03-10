@@ -1,6 +1,6 @@
-### docker-compose ERROR: bootstrap checks failed | max > virtual memory areas vm.max_map_count [65530] is too low, increase to > at least [262144]
+# docker-compose ERROR: bootstrap checks failed | max > virtual memory areas vm.max_map_count [65530] is too low, increase to > at least [262144]
 
-# solution:
+### solution:
 
 Set vm.max_map_count to at least 262144
 
