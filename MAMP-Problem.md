@@ -13,3 +13,13 @@ You should uncomment in your php.ini this line:
 `extension=php_fileinfo.dll`
 
 # [Problem] PDO連線失敗could not find driver
+
+> 在PHP使用PDO連線時，若出現下列失敗訊息，代表在php.ini中未開啟PDO相關extension.
+> 
+> `PDOException: could not find driver in...`
+
+### solution:
+
+1. 開啟php.ini
+2. 搜尋pdo
+3. 將pdo相關的extension開啟
