@@ -1,4 +1,4 @@
-# [Problem]
+# [Problem]composer create-project laravel/laravel --prefer-dist
 
 > laravel/framework[v8.12.0, ..., 8.x-dev] require league/flysystem ^1.1 -> satisfiable by league/flysystem[1.1.0, ..., 1.x-dev].
 >  
