@@ -6,7 +6,7 @@
 
 `Root composer.json requires laravel/framework ^8.12 -> satisfiable by laravel/framework[v8.12.0, ..., 8.x-dev].`
 
-solution:
+### solution:
 
 You should uncomment in your php.ini this line:
 `extension=php_fileinfo.dll`
