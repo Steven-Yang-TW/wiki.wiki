@@ -23,4 +23,5 @@ You should uncomment in your php.ini this line:
 1. 開啟php.ini
 2. 搜尋pdo
 3. 將pdo相關的extension開啟
-[[PHP] PDO連線失敗could not find driver 8月 24, 2019](https://blog.cirich.com/2019/08/php-pdocould-not-find-driver.html)
+
+[[PHP] PDO連線失敗could not find driver](https://blog.cirich.com/2019/08/php-pdocould-not-find-driver.html)
