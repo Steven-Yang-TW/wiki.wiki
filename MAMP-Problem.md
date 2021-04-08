@@ -1,4 +1,4 @@
-## Problem 1
+# [Problem 1]
 
 > laravel/framework[v8.12.0, ..., 8.x-dev] require league/flysystem ^1.1 -> satisfiable by league/flysystem[1.1.0, ..., 1.x-dev].
 >  
@@ -11,3 +11,5 @@
 You should uncomment in your php.ini this line:
 
 `extension=php_fileinfo.dll`
+
+# [Problem 2]PDO連線失敗could not find driver
