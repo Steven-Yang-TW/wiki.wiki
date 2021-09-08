@@ -1,2 +1,1 @@
-1.
-composer require tymon/jwt-auth:dev-develop
+Laravel 與 JWT 搭配運用
